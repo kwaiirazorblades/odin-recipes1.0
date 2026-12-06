@@ -1,0 +1,16 @@
+body 
+{ 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    display: block;
+}
+
+.title {
+    text-align: center;
+    background-color: aquamarine;
+}
+
+.recipes {
+    font-weight: bold;
+    background-color: antiquewhite;
+}
