@@ -3,6 +3,8 @@ body
     font-family: 'Times New Roman', Times, serif;
     font-size: 16px auto;
     background-color: burlywood;
+    border: 4px salmon;  /* por qué no funciona? ver después */
+    
 }
 
 img {
@@ -15,4 +17,5 @@ img {
 h2 {
     background-color:rgba(185, 92, 25, 0.68);
     text-align: center;
+    
 }
