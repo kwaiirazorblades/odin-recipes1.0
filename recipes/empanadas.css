@@ -1,0 +1,29 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    background-color: rgb(255, 173, 22);
+    display: block;
+}
+
+img {
+    width: 500px;
+    height: 350px;
+    margin:30px;
+    padding-left: 50px;
+}
+
+h1 {
+    text-align: center;
+    background-color: antiquewhite;
+}
+
+h2 {
+    text-align: center;
+    background-color: rgba(255, 228, 196, 0.62);
+    font-style: italic;
+}
+
+ul {
+    background-color: rgb(233, 151, 1);
+    font-style: italic;
+}
